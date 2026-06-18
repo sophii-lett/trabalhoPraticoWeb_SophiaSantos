@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded" rel="stylesheet">
+
+    <link rel="short icon" href="imagens/icone/favicon.ico"">
+    <link rel=" stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/form.css">
+    <title>Fale conosco</title>
+</head>
+
+<body>
+
+    <img src="../imagens/logo.png" alt="Logo">
+
+    <aside>
+
+        <header>
+            <h2>STUDIOO</h2>
+        </header>
+
+        <nav>
+
+            <ul>
+
+                <li>
+                    <a href="../index.html">
+                        <span class="material-symbols-rounded">home</span>
+                        Home
+                    </a>
+                </li>
+
+                <li>
+
+                    <details>
+
+                        <summary>
+                            <span class="material-symbols-rounded">person</span>
+                            Sobre Mim
+                        </summary>
+
+                        <ul>
+
+                            <li>
+                                <a href="historia.html">
+                                    <span class="material-symbols-rounded">history_edu</span>
+                                    História
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="portifolio.html">
+                                    <span class="material-symbols-rounded">work</span>
+                                    Portfólio
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </li>
+
+                <li>
+                    <a href="fale_conosco.html">
+                        <span class="material-symbols-rounded">contact_mail</span>
+                        Contato
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </aside>
+    <main>
+
+
+        <section class="apresentacao">
+
+            <header>
+                <h1>Fale com a gente</h1>
+            </header>
+        </section>
+
+        <section>
+
+            <form id="contato">
+
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" required>
+
+                <label for="nascimento">Data de Nascimento</label>
+                <input type="date" id="nascimento">
+
+                <label for="origem">Por onde nos conheceu?</label>
+                <select id="origem">
+
+                    <option value="">Selecione</option>
+                    <option>Instagram</option>
+                    <option>Facebook</option>
+                    <option>Google</option>
+                    <option>Indicação</option>
+                    <option>LinkedIn</option>
+                    <option>Outro</option>
+
+                </select>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" rows="5"></textarea>
+
+                <section>
+                    <button type="submit">
+                        Enviar
+                    </button>
+
+                    <button type="reset">
+                        Limpar
+                    </button>
+                </section>
+
+            </form>
+
+        </section>
+
+        <section id="resultado">
+
+            <h2>Dados Informados</h2>
+
+            <p id="dados">
+                Preencha o formulário para visualizar os dados.
+            </p>
+
+        </section>
+    </main>
+
+    <footer>
+
+        <h2>STUDIOO by Sophia</h2>
+
+        <p>
+            Transformando ideias em experiências digitais criativas.
+        </p>
+
+        <nav>
+
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="historia.html">História</a></li>
+                <li><a href="portifolio.html">Portfólio</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+
+        </nav>
+
+        <small>
+            © 2025 STUDIOO by Sophia. Todos os direitos reservados.
+        </small>
+
+    </footer>
+
+</body>
+
+<script src="../js/layout.js"></script>
+
+</html>

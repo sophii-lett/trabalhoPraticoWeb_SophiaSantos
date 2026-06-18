@@ -1,0 +1,103 @@
+:root{
+    --bege:#fadfb5;
+    --rosa:#e96f9c;
+    --laranja:#d55634;
+    --azul:#001845;
+
+    --branco:#ffffff;
+    --cinza-texto:#555;
+    --cinza-claro:#666;
+    --borda:#e96f9c;
+    --sombra:rgba(0,0,0,.08);
+}
+
+/* Formulário */
+
+main form{
+    max-width:900px;
+    margin:40px auto;
+    padding:40px;
+
+    background:var(--branco);
+
+    border:3px solid var(--rosa);
+
+    border-radius:25px;
+
+    box-shadow:0 5px 15px var(--sombra);
+}
+
+main form label{
+    display:block;
+
+    font-weight:bold;
+    color:var(--azul);
+
+    margin-top:15px;
+    margin-bottom:8px;
+}
+
+main form input,
+main form select,
+main form textarea{
+    width:100%;
+
+    padding:12px;
+
+    border:2px solid var(--rosa);
+    border-radius:10px;
+
+    font-size:1rem;
+
+    transition:.3s;
+}
+
+main form input:focus,
+main form select:focus,
+main form textarea:focus{
+    border-color:var(--laranja);
+    outline:none;
+}
+
+main form textarea{
+    resize:vertical;
+    min-height:140px;
+}
+
+/* Botões */
+
+main form section:last-child{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+
+    margin-top:30px;
+}
+
+main form button{
+    padding:12px 30px;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:1rem;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+main form button[type="submit"]{
+    background:var(--rosa);
+    color:var(--bege);
+}
+
+main form button[type="reset"]{
+    background:var(--laranja);
+    color:var(--bege);
+}
+
+main form button:hover{
+    opacity:.9;
+}
